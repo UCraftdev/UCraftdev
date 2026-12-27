@@ -13,7 +13,7 @@ I'm currently learning Dart Frog to build custom backends, and I'm looking for F
 ![Skills](https://skillicons.dev/icons?i=flutter,dart,firebase,react,js,html,css,nodejs,git,github)
 
 - **Mobile:** Flutter, Dart, Firebase, BLoC/Cubit, GetX, REST APIs (Dio), Google Maps
-- **Web:** HTML, CSS, JavaScript, React.js
+- **Web:** HTML, CSS, JavaScript, React.js, Laravel
 
 ## 🚀 Featured Projects
 - 🌤️ [Weather App](https://github.com/UCraftdev/weather-app) – React + Vite, [live demo](https://weather-app-ucraft.netlify.app)
